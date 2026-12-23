@@ -1,0 +1,750 @@
+.hero-nav-link.is-active {
+  background: #f5f5f5;
+  color: #181818;
+  font-weight: 600;
+}
+
+/* React Bits Motion Helpers */
+.rb-split-wrap {
+  display: inline-block;
+  vertical-align: top;
+}
+
+.rb-split-word {
+  display: inline-block;
+  will-change: transform, opacity;
+}
+
+.rb-magnet {
+  display: inline-block;
+  transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.rb-spotlight-card {
+  position: relative;
+  overflow: hidden;
+  --spotlight-x: -999px;
+  --spotlight-y: -999px;
+}
+
+.rb-spotlight-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(
+    280px circle at var(--spotlight-x) var(--spotlight-y),
+    rgba(245, 158, 45, 0.12),
+    transparent 65%
+  );
+  opacity: 0;
+  transition: opacity 0.25s ease;
+}
+
+.rb-spotlight-card:hover::before {
+  opacity: 1;
+}
+
+/* Atlas UX Benchmark Service Hero */
+.atlas-hero {
+  background: var(--color-paper);
+  padding: clamp(7.75rem, 10vw, 9.25rem) clamp(1.25rem, 4vw, 3.5rem)
+    clamp(3rem, 5vw, 4.5rem);
+}
+
+.atlas-container {
+  max-width: 1200px;
+  margin-inline: auto;
+}
+
+.atlas-back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-height: 44px;
+  color: var(--color-ink-soft);
+  font-size: 1rem;
+  font-weight: 600;
+  text-decoration: none;
+  margin-bottom: 1.5rem;
+}
+
+.atlas-back-link:hover {
+  color: var(--color-forest);
+}
+
+.atlas-hero-h1 {
+  margin: 0;
+  font-family: "Heebo", sans-serif;
+  font-weight: 700;
+  font-size: clamp(1.35rem, 9.5vw, 4.0625rem);
+  line-height: 1.03;
+  letter-spacing: -0.025em;
+  color: var(--color-ink);
+  max-width: 18ch;
+  text-wrap: balance;
+}
+
+.atlas-hero-highlight {
+  display: inline-block;
+  padding: 0.04em 0.22em 0.08em;
+  font-family: "TASA Explorer", "Heebo", sans-serif;
+  color: var(--color-forest);
+  background: var(--color-lime-wash);
+  border-right: 0.06em solid var(--color-forest);
+}
+
+.atlas-meta-sub {
+  margin: 1rem 0 0;
+  font-family: "Geist Mono", ui-monospace, monospace;
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: var(--color-forest);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.atlas-hero-lead {
+  margin: 1.35rem 0 0;
+  font-size: 1rem;
+  line-height: 1.65;
+  color: var(--color-ink-soft);
+  max-width: 58ch;
+}
+
+.atlas-hero-lead strong {
+  color: var(--color-ink);
+  font-weight: 700;
+}
+
+.atlas-cta-row {
+  margin-top: 2rem;
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+}
+
+.atlas-primary-cta.hero-cta-quote {
+  position: static;
+  left: auto;
+  top: auto;
+  width: auto;
+  height: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 0;
+  text-decoration: none;
+  transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1),
+    scale 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.atlas-primary-cta .pill-cta-label {
+  height: 48px;
+  padding: 0 1.4rem;
+  font-size: 1rem;
+  font-weight: 600;
+  box-shadow: 0 8px 28px -8px rgba(245, 158, 45, 0.45);
+}
+
+.atlas-primary-cta .pill-cta-arrow {
+  width: 48px;
+  height: 48px;
+  box-shadow: 0 8px 28px -8px rgba(245, 158, 45, 0.45);
+}
+
+.atlas-inline-link {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-height: 44px;
+  color: var(--color-ink);
+  font-size: 1rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.25s ease;
+}
+
+.atlas-inline-link::after {
+  content: "";
+  position: absolute;
+  inset-inline: 0;
+  bottom: 8px;
+  height: 1px;
+  background: currentColor;
+  transform-origin: left;
+  transform: scaleX(0);
+  transition: transform 0.3s ease-out;
+}
+
+.atlas-inline-link svg {
+  transition: transform 0.3s ease-out;
+}
+
+.atlas-inline-link:hover {
+  color: var(--color-forest);
+}
+
+.atlas-inline-link:hover svg {
+  transform: translateX(4px);
+}
+
+.atlas-inline-link:hover::after {
+  transform: scaleX(1);
+}
+
+/* Atlas Context / Why This Matters Band */
+.atlas-context-band {
+  padding-block: clamp(3rem, 5.5vw, 5rem);
+  padding-inline: clamp(1.25rem, 4vw, 3.5rem);
+  border-top: 1px solid var(--color-line);
+}
+
+.atlas-h2 {
+  margin: 0;
+  font-family: "Heebo", "Geist", sans-serif;
+  font-size: clamp(1.35rem, 4vw, 3.1rem);
+  font-weight: 700;
+  line-height: 1.08;
+  letter-spacing: -0.028em;
+  color: var(--color-ink);
+  text-wrap: balance;
+}
+
+.atlas-h2-light {
+  margin: 0;
+  font-family: "Heebo", "Geist", sans-serif;
+  font-size: clamp(1.35rem, 4vw, 3.1rem);
+  font-weight: 700;
+  line-height: 1.08;
+  letter-spacing: -0.028em;
+  color: var(--color-white);
+  text-wrap: balance;
+}
+
+.atlas-subtag {
+  display: inline-block;
+  margin-top: 0.75rem;
+  font-family: "Geist Mono", ui-monospace, monospace;
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: var(--color-forest);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.atlas-subtag-lime {
+  display: inline-block;
+  margin-top: 0.75rem;
+  font-family: "Geist Mono", ui-monospace, monospace;
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: var(--color-lime);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.atlas-prose-list {
+  margin-top: 1.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+  max-width: 68ch;
+}
+
+.atlas-prose-list p {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.65;
+  color: var(--color-ink-soft);
+}
+
+/* Atlas Dark Stage Card Deck ("What happens in this stage") */
+.atlas-dark-wrap {
+  padding-inline: clamp(1.25rem, 4vw, 3.5rem);
+  padding-block: clamp(1.5rem, 3vw, 2.5rem);
+}
+
+.atlas-dark-panel {
+  max-width: 1200px;
+  margin-inline: auto;
+  border-radius: 1.5rem;
+  background: var(--color-dark);
+  border: 1px solid var(--color-dark-line);
+  padding: clamp(2.25rem, 5vw, 4rem);
+  color: var(--color-white);
+}
+
+.atlas-deck-grid {
+  margin-top: clamp(2rem, 3.5vw, 2.75rem);
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(195px, 1fr));
+  gap: 1rem;
+}
+
+.atlas-deck-card {
+  border-radius: 1rem;
+  border: 1px solid rgba(247, 248, 247, 0.14);
+  background: var(--color-dark-surface);
+  padding: 1.5rem 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  transition: border-color 0.22s ease, transform 0.22s ease;
+}
+
+.atlas-deck-card:hover {
+  border-color: rgba(245, 158, 45, 0.55);
+  transform: translateY(-2px);
+}
+
+.atlas-icon-badge {
+  width: 44px;
+  height: 44px;
+  border-radius: 9999px;
+  border: 1px solid rgba(245, 158, 45, 0.3);
+  background: var(--color-dark);
+  color: var(--color-lime);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.atlas-deck-title {
+  margin: 0;
+  font-family: "Heebo", "Geist", sans-serif;
+  font-size: 1.35rem;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--color-white);
+}
+
+.atlas-deck-desc {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.55;
+  color: #cbd0cd;
+}
+
+/* Atlas Deliverables & Tools Split ("What you get.") */
+.atlas-deliverables-band {
+  padding-block: clamp(3.5rem, 6vw, 5.5rem);
+  padding-inline: clamp(1.25rem, 4vw, 3.5rem);
+}
+
+.atlas-deliverables-split {
+  margin-top: clamp(2rem, 3.5vw, 2.75rem);
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.65fr);
+  gap: clamp(2rem, 5vw, 4.5rem);
+  align-items: start;
+}
+
+.atlas-check-grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 2rem;
+}
+
+.atlas-check-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  padding-block: 1rem;
+  border-top: 1px solid var(--color-line);
+  font-size: 1rem;
+  line-height: 1.5;
+  color: var(--color-ink);
+  font-weight: 500;
+}
+
+.atlas-check-dot {
+  width: 24px;
+  height: 24px;
+  border-radius: 9999px;
+  background: var(--color-lime);
+  color: #1a0c04;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 0.1rem;
+}
+
+.atlas-tools-col {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.atlas-meta-label {
+  margin: 0 0 0.75rem;
+  font-family: "Geist Mono", ui-monospace, monospace;
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: var(--color-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.atlas-tools-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+}
+
+.atlas-tool-pill {
+  padding: 0.45rem 0.9rem;
+  border-radius: 9999px;
+  background: var(--color-mist);
+  border: 1px solid var(--color-line);
+  color: var(--color-ink);
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.atlas-scope-value {
+  margin: 0;
+  font-family: "Heebo", "Geist", sans-serif;
+  font-size: 1.35rem;
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--color-ink);
+}
+
+.atlas-stat-mini-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+  padding-top: 0.5rem;
+  border-top: 1px solid var(--color-line);
+}
+
+.atlas-stat-mini strong {
+  display: block;
+  font-family: "Heebo", sans-serif;
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--color-ink);
+}
+
+.atlas-stat-mini span {
+  font-size: 0.82rem;
+  color: var(--color-muted);
+}
+
+/* Atlas Notched Exclusive FAQ */
+.atlas-faq-band {
+  padding-block: clamp(3rem, 5.5vw, 5rem);
+  padding-inline: clamp(1.25rem, 4vw, 3.5rem);
+}
+
+.atlas-faq-split {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  gap: clamp(2rem, 5vw, 4rem);
+  align-items: start;
+}
+
+.atlas-faq-intro {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.15rem;
+}
+
+.atlas-faq-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.atlas-faq-item {
+  border-radius: 1rem;
+  border: 1.5px solid var(--color-line);
+  background: var(--color-white);
+  overflow: hidden;
+  transition: border-color 0.2s ease;
+}
+
+.atlas-faq-item[open] {
+  border-color: var(--color-forest);
+}
+
+.atlas-faq-cap {
+  height: 10px;
+  background: var(--color-dark);
+}
+
+.atlas-faq-summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 1.2rem 1.35rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: 56px;
+}
+
+.atlas-faq-summary::-webkit-details-marker {
+  display: none;
+}
+
+.atlas-faq-q-wrap {
+  display: flex;
+  align-items: baseline;
+  gap: 0.9rem;
+}
+
+.atlas-faq-num {
+  font-family: "Geist Mono", ui-monospace, monospace;
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--color-forest);
+  flex-shrink: 0;
+}
+
+.atlas-faq-q {
+  font-family: "Heebo", "Geist", sans-serif;
+  font-size: 1.35rem;
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--color-ink);
+}
+
+.atlas-faq-toggle {
+  width: 36px;
+  height: 36px;
+  border-radius: 9999px;
+  background: var(--color-dark);
+  color: var(--color-white);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.25s ease;
+}
+
+.atlas-faq-item[open] .atlas-faq-toggle {
+  background: var(--color-lime);
+  color: #1a0c04;
+  transform: rotate(45deg);
+}
+
+.atlas-faq-answer {
+  padding: 0 1.35rem 1.35rem 3.25rem;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--color-ink-soft);
+}
+
+.atlas-faq-answer p {
+  margin: 0;
+}
+
+.atlas-faq-item::details-content {
+  interpolate-size: allow-keywords;
+  overflow: clip;
+  contain: layout;
+}
+
+.atlas-faq-item:not([open])::details-content {
+  block-size: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .atlas-faq-item::details-content {
+    transition: block-size 0.28s ease-in-out, content-visibility 0.28s allow-discrete;
+  }
+}
+
+/* Atlas Cross-Service Directory Card + Prev/Next Pagers */
+.atlas-cross-wrap {
+  padding-block: clamp(1.5rem, 3.5vw, 3rem);
+  padding-inline: clamp(1.25rem, 4vw, 3.5rem);
+}
+
+.atlas-cross-card {
+  max-width: 1200px;
+  margin-inline: auto;
+  border-radius: 1.5rem;
+  background: var(--color-dark);
+  border: 1px solid var(--color-dark-line);
+  padding: clamp(2.25rem, 5vw, 3.75rem);
+  color: var(--color-white);
+}
+
+.atlas-cross-desc {
+  margin: 1rem 0 0;
+  color: #b7bdb9;
+  font-size: 1rem;
+  line-height: 1.6;
+  max-width: 58ch;
+}
+
+.atlas-stage-pills-row {
+  margin-top: 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.35rem;
+}
+
+.atlas-stage-pills {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  flex-wrap: balance;
+  gap: 0.65rem;
+  inline-size: 100%;
+}
+
+.atlas-stage-pill {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0.55rem 1.05rem;
+  border-radius: 9999px;
+  border: 1px solid rgba(247, 248, 247, 0.2);
+  background: rgba(255, 255, 255, 0.03);
+  color: #dce0dd;
+  font-size: 0.82rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.atlas-stage-pill:hover {
+  border-color: var(--color-lime);
+  color: var(--color-lime);
+}
+
+.atlas-stage-pill.is-current {
+  background: var(--color-lime);
+  border-color: var(--color-lime);
+  color: #1a0c04;
+  font-weight: 700;
+}
+
+.atlas-all-services-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-height: 44px;
+  color: var(--color-lime);
+  font-weight: 600;
+  font-size: 1rem;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.atlas-all-services-link:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.atlas-pagers {
+  max-width: 1200px;
+  margin: 1.15rem auto 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.15rem;
+}
+
+.atlas-pager-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.5rem 1.75rem;
+  border-radius: 1rem;
+  border: 1px solid var(--color-line);
+  background: var(--color-white);
+  color: var(--color-ink);
+  text-decoration: none;
+  min-height: 92px;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.atlas-pager-card:hover {
+  border-color: var(--color-forest);
+  transform: translateY(-2px);
+}
+
+.atlas-pager-card.is-next {
+  text-align: right;
+}
+
+.atlas-pager-dir {
+  display: block;
+  font-family: "Geist Mono", ui-monospace, monospace;
+  font-size: 0.82rem;
+  color: var(--color-muted);
+  text-transform: uppercase;
+}
+
+.atlas-pager-title {
+  display: block;
+  margin-top: 0.25rem;
+  font-family: "Heebo", "Geist", sans-serif;
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--color-ink);
+}
+
+/* Showcase Strip Above Consultation */
+.atlas-showcase-band {
+  padding-block: clamp(3rem, 5vw, 4.5rem);
+  padding-inline: clamp(1.25rem, 4vw, 3.5rem);
+}
+
+.atlas-showcase-grid {
+  margin-top: 2rem;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+@media (max-width: 959px) {
+  .atlas-hero {
+    padding-top: 5.5rem;
+  }
+
+  .atlas-deliverables-split,
+  .atlas-faq-split,
+  .atlas-check-grid,
+  .atlas-pagers,
+  .atlas-showcase-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .atlas-pager-card.is-next {
+    text-align: left;
+  }
+
+  .rb-spotlight-card::before {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rb-magnet,
+  .atlas-deck-card,
+  .atlas-pager-card,
+  .atlas-faq-toggle {
+    transition: none;
+    transform: none;
+  }
+}

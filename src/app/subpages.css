@@ -1,0 +1,1165 @@
+/* Dedicated Styling for /about, /work, /blog, and /contact within DESIGN.md tokens */
+
+/* Shared Subpage Editorial Hero */
+.subpage-hero {
+  background: var(--color-paper);
+  padding: clamp(7.75rem, 10vw, 9.25rem) clamp(1.25rem, 4vw, 3.5rem)
+    clamp(2.75rem, 4.5vw, 4rem);
+  border-bottom: 1px solid var(--color-line);
+}
+
+.subpage-lead {
+  margin: 1.35rem 0 0;
+  font-size: 1rem;
+  line-height: 1.65;
+  color: var(--color-ink-soft);
+  max-width: 62ch;
+}
+
+.subpage-lead strong {
+  color: var(--color-ink);
+  font-weight: 700;
+}
+
+/* ===========================
+   /about (Marino About Architecture)
+   =========================== */
+.marino-about-hero {
+  background: var(--color-paper);
+  padding: clamp(7.75rem, 10vw, 9.25rem) clamp(1.25rem, 4vw, 3.5rem)
+    clamp(3rem, 5vw, 4.5rem);
+}
+
+.marino-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  gap: clamp(2rem, 4.5vw, 4rem);
+  align-items: center;
+}
+
+.marino-hero-intro-row {
+  margin-top: 1.75rem;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 1.25rem;
+  align-items: start;
+}
+
+.marino-est-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-self: start;
+  width: fit-content;
+  min-height: 36px;
+  padding: 0.35rem 0.95rem;
+  border-radius: 9999px;
+  background: var(--color-lime);
+  color: #1a0c04;
+  font-family: "Geist Mono", ui-monospace, monospace;
+  font-size: 0.82rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.marino-hero-desc {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.65;
+  color: var(--color-ink-soft);
+}
+
+.marino-hero-actions {
+  margin-top: 2rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.marino-direct-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem 1.35rem;
+}
+
+.marino-direct-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 44px;
+  color: var(--color-ink);
+  font-size: 0.92rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.marino-direct-link:hover {
+  color: var(--color-forest);
+}
+
+.marino-hero-visual {
+  position: relative;
+  padding-top: 0.75rem;
+}
+
+.marino-float-badge {
+  position: relative;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  padding: 0.45rem 1rem;
+  border-radius: 9999px;
+  background: var(--color-lime);
+  color: #1a0c04;
+  font-family: "Geist Mono", ui-monospace, monospace;
+  font-size: 0.8rem;
+  font-weight: 600;
+  box-shadow: 0 8px 20px rgba(26, 26, 25, 0.14);
+  margin-bottom: -1rem;
+  margin-inline-start: 1rem;
+}
+
+.marino-hero-frame {
+  margin: 0;
+  border-radius: 1.25rem;
+  overflow: hidden;
+  border: 1px solid var(--color-line);
+  background: var(--color-white);
+  box-shadow: 0 18px 40px rgba(109, 18, 24, 0.1);
+}
+
+.marino-hero-frame img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  object-position: top;
+}
+
+.marino-frame-caption {
+  padding: 0.85rem 1.15rem;
+  font-family: "Geist Mono", ui-monospace, monospace;
+  font-size: 0.78rem;
+  color: var(--color-ink-soft);
+  border-top: 1px solid var(--color-line);
+  background: var(--color-paper-elevated);
+}
+
+/* Mission Split */
+.marino-mission-band {
+  padding-block: clamp(3rem, 5vw, 4.75rem);
+  padding-inline: clamp(1.25rem, 4vw, 3.5rem);
+  border-top: 1px solid var(--color-line);
+}
+
+.marino-mission-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  gap: clamp(2rem, 5vw, 4rem);
+  align-items: center;
+}
+
+.marino-body-copy {
+  margin: 1rem 0 0;
+  font-size: 1rem;
+  line-height: 1.65;
+  color: var(--color-ink-soft);
+}
+
+.marino-mission-frame {
+  margin: 0;
+  border-radius: 1.25rem;
+  overflow: hidden;
+  border: 1px solid var(--color-line);
+  background: var(--color-white);
+}
+
+.marino-mission-frame img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  object-position: top;
+}
+
+/* White Rounded Card Wrappers (Story + Callback, Services) */
+.marino-card-wrap {
+  padding-inline: clamp(1.25rem, 4vw, 3.5rem);
+  padding-block: clamp(1.25rem, 2.5vw, 2rem);
+}
+
+.marino-white-card {
+  max-width: 1200px;
+  margin-inline: auto;
+  border-radius: 1.5rem;
+  background: var(--color-white);
+  border: 1px solid var(--color-line);
+  padding: clamp(2rem, 4.5vw, 3.75rem);
+}
+
+.marino-story-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+  gap: clamp(2rem, 5vw, 4rem);
+  align-items: start;
+}
+
+.marino-card-h2 {
+  margin: 0;
+  font-family: "Heebo", "Geist", sans-serif;
+  font-size: clamp(1.35rem, 3.2vw, 2.5rem);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.025em;
+  color: var(--color-ink);
+  text-wrap: balance;
+}
+
+.marino-callback-form {
+  margin-top: 1.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+}
+
+.marino-field {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0.35rem;
+}
+
+.marino-label {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--color-ink);
+}
+
+.marino-input {
+  width: 100%;
+  min-height: 48px;
+  padding: 0.72rem 0.95rem;
+  border-radius: 0.65rem;
+  border: 1.5px solid #767676;
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font: inherit;
+  font-size: 1rem;
+}
+
+.marino-input:focus-visible {
+  outline: 2.5px solid var(--color-forest);
+  outline-offset: 2px;
+  border-color: var(--color-forest);
+}
+
+.marino-input:user-invalid,
+.marino-input.is-invalid {
+  border-color: #b91c1c;
+  background: #fef2f2;
+}
+
+.marino-err {
+  margin: 0;
+  color: #b91c1c;
+  font-size: 0.84rem;
+  font-weight: 600;
+}
+
+.marino-callback-ready {
+  margin-top: 1.5rem;
+  padding: 1.35rem;
+  border-radius: 1rem;
+  background: var(--color-mist);
+  border: 1px solid var(--color-forest);
+}
+
+.marino-callback-ready-title {
+  margin: 0;
+  font-weight: 700;
+  color: var(--color-ink);
+}
+
+.marino-callback-actions {
+  margin-top: 1.15rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.marino-reset-link {
+  margin-top: 1rem;
+  background: none;
+  border: 0;
+  padding: 0.25rem 0;
+  color: var(--color-forest);
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.marino-story-col {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.marino-story-divider {
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--color-line);
+}
+
+.marino-sub-h3 {
+  margin: 0;
+  font-family: "Heebo", "Geist", sans-serif;
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--color-ink);
+}
+
+.marino-dark-pill {
+  margin-top: 1.25rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 44px;
+  padding: 0.65rem 1.35rem;
+  border-radius: 9999px;
+  background: var(--color-ink);
+  color: var(--color-lime);
+  font-size: 0.92rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 0.2s ease;
+}
+
+.marino-dark-pill:hover {
+  background: var(--color-forest-deep);
+}
+
+/* 4 Operating Pillars Strip */
+.marino-pillars-band {
+  padding-block: clamp(2.5rem, 4.5vw, 3.75rem);
+  padding-inline: clamp(1.25rem, 4vw, 3.5rem);
+}
+
+.marino-pillars-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.15rem;
+}
+
+.marino-pillar-card {
+  padding: 1.5rem 1.35rem;
+  border-radius: 1rem;
+  background: var(--color-mist);
+  border: 1px solid var(--color-line);
+}
+
+.marino-pillar-title {
+  margin: 0;
+  font-family: "Heebo", "Geist", sans-serif;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--color-ink);
+}
+
+.marino-pillar-desc {
+  margin: 0.65rem 0 0;
+  font-size: 0.94rem;
+  line-height: 1.58;
+  color: var(--color-ink-soft);
+}
+
+.marino-roster-band {
+  background: var(--color-white);
+  border-block: 1px solid var(--color-line);
+  padding-block: 1.4rem;
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(
+    to right,
+    transparent 0%,
+    #000 7%,
+    #000 93%,
+    transparent 100%
+  );
+  mask-image: linear-gradient(
+    to right,
+    transparent 0%,
+    #000 7%,
+    #000 93%,
+    transparent 100%
+  );
+}
+
+.marino-roster-track {
+  display: flex;
+  align-items: center;
+  gap: 3rem;
+  width: max-content;
+  animation: marino-marquee 26s linear infinite;
+}
+
+.marino-roster-item {
+  font-family: "Heebo", "Geist", sans-serif;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--color-muted);
+  white-space: nowrap;
+}
+
+@keyframes marino-marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.marino-services-lead {
+  max-width: 62ch;
+}
+
+.marino-capability-pills {
+  list-style: none;
+  margin: 1.5rem 0 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+.marino-outline-pill {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0.5rem 1.1rem;
+  border-radius: 9999px;
+  border: 1.5px solid var(--color-line);
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.marino-outline-pill:hover {
+  background: var(--color-lime);
+  border-color: var(--color-ink);
+  color: #1a0c04;
+}
+
+/* Dark Masonry Case Studies + Testimonial Switcher */
+.marino-dark-wrap {
+  padding-inline: clamp(1.25rem, 4vw, 3.5rem);
+  padding-block: clamp(1.75rem, 3.5vw, 2.75rem);
+}
+
+.marino-dark-panel {
+  max-width: 1200px;
+  margin-inline: auto;
+  border-radius: 1.5rem;
+  background: var(--color-dark);
+  border: 1px solid var(--color-dark-line);
+  padding: clamp(2.25rem, 5vw, 4rem);
+  color: var(--color-white);
+}
+
+.marino-results-header {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.9fr);
+  gap: 1.5rem 3rem;
+  align-items: end;
+  margin-bottom: clamp(1.75rem, 3.5vw, 2.75rem);
+}
+
+.marino-results-aside {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.85rem;
+}
+
+.marino-case-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(1.25rem, 2.75vw, 2rem);
+}
+
+.marino-case-card {
+  border-radius: 1.1rem;
+  border: 1px solid rgba(247, 248, 247, 0.14);
+  background: var(--color-dark-surface);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.marino-case-body {
+  padding: 1.35rem 1.4rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.marino-case-footer {
+  margin-top: auto;
+  padding-top: 1.15rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.85rem;
+}
+
+.marino-case-media {
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  border-bottom: 1px solid rgba(247, 248, 247, 0.12);
+}
+
+.marino-case-media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+}
+
+.marino-case-body {
+  padding: 1.35rem 1.4rem 1.5rem;
+}
+
+.marino-case-title {
+  margin: 0;
+  font-family: "Heebo", "Geist", sans-serif;
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--color-white);
+}
+
+.marino-case-summary {
+  margin: 0.65rem 0 0;
+  font-size: 0.94rem;
+  line-height: 1.55;
+  color: #c7cdc9;
+}
+
+.marino-case-footer {
+  margin-top: 1.15rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.85rem;
+}
+
+.marino-case-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-height: 44px;
+  color: var(--color-lime);
+  font-size: 0.92rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.marino-case-link:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.marino-case-tags {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.marino-case-tags li {
+  padding: 0.25rem 0.65rem;
+  border-radius: 9999px;
+  border: 1px solid rgba(247, 248, 247, 0.2);
+  color: #dce0dd;
+  font-size: 0.76rem;
+}
+
+.marino-results-desc {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.65;
+  color: #b7bdb9;
+}
+
+/* Testimonial Switcher Card inside Dark Showcase */
+.marino-testimonial-box {
+  margin-top: clamp(1.5rem, 3vw, 2.25rem);
+  padding: clamp(1.5rem, 3vw, 2.25rem);
+  border-radius: 1.1rem;
+  border: 1px solid rgba(245, 158, 45, 0.35);
+  background: var(--color-forest-deep);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 1.25rem 2rem;
+  align-items: end;
+}
+
+.marino-testimonial-quote {
+  margin: 0;
+  font-family: "Heebo", "Geist", sans-serif;
+  font-size: 1.25rem;
+  font-weight: 500;
+  line-height: 1.45;
+  color: var(--color-white);
+}
+
+.marino-testimonial-author {
+  margin: 0.9rem 0 0;
+  font-family: "Geist Mono", ui-monospace, monospace;
+  font-size: 0.82rem;
+  color: var(--color-lime);
+}
+
+.marino-testimonial-controls {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.marino-circle-btns {
+  display: flex;
+  gap: 0.55rem;
+}
+
+.marino-circle-btn {
+  width: 44px;
+  height: 44px;
+  border-radius: 9999px;
+  border: 0;
+  background: var(--color-lime);
+  color: #1a0c04;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 8px 24px -8px rgba(245, 158, 45, 0.45);
+  transition: background-color 0.25s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 0.25s cubic-bezier(0.16, 1, 0.3, 1),
+    scale 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.marino-circle-btn:hover {
+  background: #fbbf63;
+}
+
+.marino-circle-btn:active {
+  scale: 0.94;
+}
+
+.marino-counter {
+  font-family: "Geist Mono", ui-monospace, monospace;
+  font-size: 0.85rem;
+  color: #e4e7e4;
+}
+
+/* Kinetic Credentials Marquee & Mid-Page CTA */
+.marino-kinetic-band {
+  padding-block: clamp(3rem, 5.5vw, 4.75rem);
+  overflow: hidden;
+}
+
+.marino-kinetic-wrap {
+  position: relative;
+  padding-block: 1.5rem;
+}
+
+.marino-kinetic-track {
+  -webkit-mask-image: linear-gradient(
+    to right,
+    transparent 0%,
+    #000 6%,
+    #000 94%,
+    transparent 100%
+  );
+  mask-image: linear-gradient(
+    to right,
+    transparent 0%,
+    #000 6%,
+    #000 94%,
+    transparent 100%
+  );
+}
+
+.marino-kinetic-badge {
+  position: absolute;
+  z-index: 2;
+  padding: 0.4rem 0.95rem;
+  border-radius: 9999px;
+  background: var(--color-lime);
+  color: #1a0c04;
+  font-family: "Geist Mono", ui-monospace, monospace;
+  font-size: 0.78rem;
+  font-weight: 700;
+  box-shadow: 0 6px 18px rgba(26, 26, 25, 0.14);
+}
+
+.marino-kinetic-badge.is-left {
+  top: 0;
+  left: clamp(1.5rem, 12vw, 14rem);
+}
+
+.marino-kinetic-badge.is-right {
+  bottom: 0;
+  right: clamp(1.5rem, 12vw, 14rem);
+}
+
+.marino-kinetic-track {
+  display: flex;
+  gap: 2rem;
+  width: max-content;
+  font-family: "Heebo", sans-serif;
+  font-size: clamp(2.25rem, 5.5vw, 4.25rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: var(--color-ink);
+  white-space: nowrap;
+  animation: marino-marquee 24s linear infinite;
+}
+
+.marino-mid-cta {
+  margin-top: 2.5rem;
+  padding-inline: 1.25rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem 1.35rem;
+}
+
+.marino-mid-cta-text {
+  margin: 0;
+  font-family: "Heebo", sans-serif;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--color-ink);
+}
+
+/* Insights Preview Band on /about */
+.marino-insights-band {
+  background: var(--color-dark);
+  padding-block: clamp(3.25rem, 6vw, 5rem);
+  padding-inline: clamp(1.25rem, 4vw, 3.5rem);
+  border-bottom: 1px solid rgba(247, 248, 247, 0.12);
+}
+
+.marino-insights-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1.25rem;
+}
+
+.marino-insights-grid {
+  margin-top: 2rem;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.marino-insight-card {
+  padding: 1.5rem;
+  border-radius: 1rem;
+  border: 1px solid rgba(247, 248, 247, 0.14);
+  background: var(--color-dark-surface);
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.marino-insight-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  font-family: "Geist Mono", ui-monospace, monospace;
+  font-size: 0.76rem;
+  color: var(--color-lime);
+}
+
+.marino-insight-title {
+  margin: 0;
+  font-family: "Heebo", "Geist", sans-serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--color-white);
+}
+
+.marino-insight-summary {
+  margin: 0;
+  font-size: 0.94rem;
+  line-height: 1.55;
+  color: #c7cdc9;
+  flex: 1;
+}
+
+/* ===========================
+   /work, /blog, /contact Shared Layouts
+   =========================== */
+.filter-bar {
+  margin-top: 2rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  align-items: center;
+}
+
+.filter-tab-btn {
+  min-height: 44px;
+  padding: 0.5rem 1.15rem;
+  border-radius: 9999px;
+  border: 1.5px solid #767676;
+  background: var(--color-white);
+  color: var(--color-ink);
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.filter-tab-btn:hover {
+  border-color: var(--color-forest);
+}
+
+.filter-tab-btn.is-selected {
+  background: var(--color-dark);
+  border-color: var(--color-dark);
+  color: var(--color-lime);
+}
+
+.work-metrics-ledger {
+  margin-top: 2rem;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  border: 1px solid var(--color-line);
+  border-radius: 1rem;
+  background: var(--color-white);
+  overflow: hidden;
+  max-width: 52rem;
+}
+
+.work-metric-cell {
+  padding: 1.1rem 1.25rem;
+  border-right: 1px solid var(--color-line);
+}
+
+.work-metric-cell:last-child {
+  border-right: 0;
+}
+
+.work-metric-cell strong {
+  display: block;
+  font-family: "Heebo", sans-serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--color-ink);
+}
+
+.work-metric-cell span {
+  display: block;
+  margin-top: 0.25rem;
+  font-size: 0.82rem;
+  color: var(--color-muted);
+}
+
+.work-detail-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.work-card.work-card--featured {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  align-items: stretch;
+}
+
+.work-card.work-card--featured .work-media {
+  height: 100%;
+  aspect-ratio: auto;
+  min-height: 280px;
+  border-bottom: 0;
+  border-right: 1px solid var(--color-line);
+}
+
+.work-card-actions {
+  margin-top: auto;
+  padding-top: 1.15rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1.15rem;
+  border-top: 1px solid var(--color-line);
+}
+
+.work-outcome-note {
+  margin: 0.75rem 0 0;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--color-line);
+  font-size: 0.92rem;
+  line-height: 1.55;
+  color: var(--color-ink);
+  margin-bottom: 1rem;
+}
+
+.blog-controls-bar {
+  margin-top: 2rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem 1.5rem;
+}
+
+.blog-search-form {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.blog-search-input {
+  min-height: 48px;
+  inline-size: clamp(260px, 28vw, 340px);
+  padding: 0.6rem 1.15rem;
+  border-radius: 9999px;
+  border: 1.5px solid #767676;
+  background: var(--color-white);
+  color: var(--color-ink);
+  font: inherit;
+  font-size: max(1rem, 1em);
+}
+
+.blog-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.35rem;
+}
+
+.blog-card--featured {
+  grid-column: 1 / -1;
+}
+
+.blog-card {
+  border-radius: 1rem;
+  border: 1px solid var(--color-line);
+  background: var(--color-white);
+  padding: 1.65rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.blog-card-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  font-family: "Geist Mono", ui-monospace, monospace;
+  font-size: 0.78rem;
+  color: var(--color-forest);
+}
+
+.blog-card-title {
+  margin: 0;
+  font-family: "Heebo", "Geist", sans-serif;
+  font-size: 1.35rem;
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--color-ink);
+}
+
+.blog-card-summary {
+  margin: 0;
+  font-size: 0.96rem;
+  line-height: 1.6;
+  color: var(--color-ink-soft);
+}
+
+.blog-reader-details {
+  margin-top: auto;
+  border-top: 1px solid var(--color-line);
+  padding-top: 0.85rem;
+}
+
+.blog-reader-summary {
+  list-style: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-height: 44px;
+  color: var(--color-forest);
+  font-weight: 700;
+  font-size: 0.92rem;
+  cursor: pointer;
+}
+
+.blog-reader-summary::-webkit-details-marker {
+  display: none;
+}
+
+.blog-reader-body {
+  margin-top: 0.9rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: var(--color-ink-soft);
+}
+
+.blog-reader-takeaways {
+  margin: 0;
+  padding-inline-start: 1.2rem;
+  color: var(--color-ink);
+  font-size: 0.92rem;
+  line-height: 1.55;
+}
+
+.contact-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.contact-channel-card {
+  padding: 1.65rem;
+  border-radius: 1rem;
+  border: 1px solid var(--color-line);
+  background: var(--color-white);
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.contact-channel-title {
+  margin: 0;
+  font-family: "Heebo", "Geist", sans-serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--color-ink);
+}
+
+.contact-channel-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.contact-channel-list a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  color: var(--color-forest);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.contact-channel-list a:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+@media (max-width: 959px) {
+  .marino-hero-grid,
+  .marino-mission-grid,
+  .marino-story-grid,
+  .marino-pillars-grid,
+  .marino-results-header,
+  .marino-case-grid,
+  .marino-testimonial-box,
+  .marino-insights-grid,
+  .work-detail-grid,
+  .work-card.work-card--featured,
+  .blog-grid,
+  .contact-cards-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .work-card.work-card--featured .work-media {
+    min-height: 0;
+    aspect-ratio: 3 / 2;
+    border-right: 0;
+    border-bottom: 1px solid var(--color-line);
+  }
+
+  .work-metrics-ledger {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .work-metric-cell:nth-child(2n) {
+    border-right: 0;
+  }
+
+  .work-metric-cell:nth-child(-n + 2) {
+    border-bottom: 1px solid var(--color-line);
+  }
+
+  .marino-hero-intro-row {
+    grid-template-columns: 1fr;
+  }
+
+  .marino-kinetic-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    padding-inline: 1.25rem;
+    margin-bottom: 0.85rem;
+  }
+
+  .marino-kinetic-badge {
+    position: static;
+    display: inline-flex;
+  }
+
+  .blog-search-region,
+  .blog-search-form {
+    width: 100%;
+  }
+
+  .blog-search-input {
+    width: 100%;
+    inline-size: 100%;
+    min-width: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marino-roster-track,
+  .marino-kinetic-track {
+    animation: none;
+    width: auto;
+    flex-wrap: wrap;
+    white-space: normal;
+  }
+
+  .marino-kinetic-track span:nth-child(2) {
+    display: none;
+  }
+}
